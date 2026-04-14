@@ -1,0 +1,194 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+body{
+     max-width: 100%;
+    width: 85%;
+    margin: 0 auto;
+
+}
+ul{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    
+    
+}
+a{
+    color: grey;
+}
+a:hover{
+    color: black;
+}
+.a2{
+    color: white;
+    background-color: blue;
+    padding: 3px 7px;
+    border-radius: 99px;
+    
+}
+.b1{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    
+}
+.a1{
+   
+    display: flex;
+    align-items: center;
+justify-content: space-between;
+   padding: 25px 0px;
+    
+}
+.k1{
+    background-color: white;
+    border-radius: 99px;
+    padding: 5px 15px;
+ margin-top: 20px;
+ border: 2px solid blue;
+ color: blue;
+}
+.k1:active{
+    background-color: blue;
+    color: white;
+}
+p{
+     margin-top: 20px;
+color: grey;
+font-size: 18px;
+}
+.b2{
+    margin-top: 40px    ;
+       display: flex;
+    align-items: center;
+justify-content: space-between;
+}
+.h2{
+  font-size: 35px;
+}
+h1{
+text-align: center;
+margin: 40px;
+}
+.l1{
+    text-align: center;
+}
+.ota{
+           display: flex;
+    align-items: center;
+justify-content: center;
+gap: 25px;
+
+}
+.bola{
+    border: 2px solid white;
+    background-color: rgb(215, 215, 215);
+    width: 280px;
+    height: 300px;
+    border-radius: 15px;
+      display: flex;
+    align-items: center;
+justify-content: center;
+flex-direction: column;
+margin: 25px 0px;
+}
+.orta{
+      display: flex;
+    align-items: center;
+justify-content: center;
+}
+.w1{
+    color: blue;
+}
+.o1{
+    width: 276px;
+    height: 150px;
+    margin-bottom: auto;
+}
+.bola1{
+      border: 2px solid white;
+    background-color: rgb(215, 215, 215);
+    width: 280px;
+    height: 380px;
+    border-radius: 15px;
+      display: flex;
+    align-items: center;
+justify-content: center;
+flex-direction: column;
+margin: 25px 0px;
+}
+.ko1{
+      display: flex;
+    align-items: center;
+justify-content: center;
+flex-direction: column;
+background-color: rgb(215, 215, 215);
+margin-bottom: 20px;
+}
+.a0{
+     color:rgb(0, 183, 255) ;
+    background-color: white;
+    padding: 3px 7px;
+    border-radius: 99px;
+}
+.m1{
+    flex-direction: column;
+}
+.yer{
+    margin-top: 50px; 
+    display: flex;
+    align-items: center;
+justify-content: space-evenly;
+background-color: rgb(0, 183, 255);
+height: 250px;
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
